@@ -2,7 +2,7 @@
   "app_name": "Erls App VIP",
   "password": "123456",
   "saluran" : "https://whatsapp.com/channel/0029Vb9bhm360eBboB2dgO1A",
-  "maintenance": false,
+  "maintenance": true,
   "version": "1.0.0",
   "menu": {
     "dashboard": true,
