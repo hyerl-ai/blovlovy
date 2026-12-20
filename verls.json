@@ -4,10 +4,19 @@
   "saluran" : "https://whatsapp.com/channel/0029Vb9bhm360eBboB2dgO1A",
   "maintenance": false,
   "version": "1.0.0",
-  "menu": {
-    "dashboard": true,
-    "services": true,
-    "applications": true,
-    "settings": true
+  "list": {
+    "01": "Capcut",
+    "02": "Netflix",
+    "03": "Alight Motion"
+  },
+  "iconList": {
+    "01": "https://....png",
+    "02": "https://....png",
+    "03": "https://....png"
+  },
+  "directKlik": {
+    "01": "https://....com",
+    "02": "https://....com",
+    "03": "https://....com"
   }
 }
